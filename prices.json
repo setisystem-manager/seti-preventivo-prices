@@ -1,7 +1,128 @@
 {
-  "updated_at": "2026-12-02T17:03:00+01:00",
-  "source": "initial",
-  "currency": "EUR",
-  "vat_included": true,
-  "items": []
+ "updated_at": "2026-12-02T17:14:18+01:00",
+ "source": "auto-refresh (Tecnomat, IVA inclusa)",
+ "currency": "EUR",
+ "vat_included": true,
+ "items": [
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x1,5 mmq COLORE GRIGIO MATASSA 100 m",
+   "price": 27.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x1,5 mmq COLORE BIANCO MATASSA 100 m",
+   "price": 27.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x1,5 mmq COLORE ROSSO MATASSA 100 m",
+   "price": 27.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x1,5 mmq COLORE GIALLO / VERDE MATASSA 100 m",
+   "price": 25.6,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x2,5 mmq COLORE BLU MATASSA 100 m",
+   "price": 41.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "Cavo unipolare fs17 cpr 450/750 sezione 1x2,5 mmq colore nero matassa 100 m",
+   "price": 41.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 450/750 V  SEZIONE 1x2,5 mm² COLORE NERO MATASSA DA 15 m",
+   "price": 10.5,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x4 mmq COLORE MARRONE MATASSA 100 m",
+   "price": 73.9,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 CPR 450/750 SEZIONE 1x6 mmq COLORE NERO MATASSA 100 m",
+   "price": 102.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 450/750 V SEZIONE 1x6 mm² COLORE NERO MATASSA 15 m",
+   "price": 24.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO UNIPOLARE FS17 450/750 V SEZIONE 1x6 mm² COLORE GIALLO/VERDE MATASSA 15 m",
+   "price": 24.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO FROR 3x0,50 mmq CAVO ANTIFIAMMA CPR GRIGIO DIN47100 S3,D1,A MATASSA 100 m",
+   "price": 93.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO FROR 2x0,50 mmq CAVO ANTIFIAMMA CPR GRIGIO DIN47100 S3,D1,A MATASSA 100 m",
+   "price": 72.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO TRIPOLARE FG16(O)R16 0,6/1 kV SEZIONE 3G2,5 mmq COLORE GRIGIO MATASSA 100m",
+   "price": 155.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO TRIPOLARE FG16(O)R16 0,6/1 kV SEZIONE 3G2,5 mmq COLORE GRIGIO MATASSA 50m",
+   "price": 79.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO TRIPOLARE FG16(O)M16 0,6/1 kV SEZIONE 3G2,5 mmq COLORE VERDE MATASSA 100m",
+   "price": 209.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO TRIPOLARE FG16(O)R16 0,6/1 kV SEZIONE 3G1,5 mmq COLORE GRIGIO MATASSA 50m",
+   "price": 69.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO TRIPOLARE FG16(O)M16 0,6/1 kV SEZIONE 3G1,5 mmq COLORE VERDE MATASSA 100 m",
+   "price": 155.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO PENTAPOLARE FG16(O)R16 0,6/1 kV SEZIONE 5G2,5 mmq COLORE GRIGIO MATASSA 100m",
+   "price": 269.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  },
+  {
+   "name": "CAVO PENTAPOLARE FG16(O)R16 0,6/1 kV SEZIONE 5G6 mmq COLORE GRIGIO MATASSA 50m",
+   "price": 309.0,
+   "updated_at": "2026-12-02T17:14:18+01:00",
+   "source": "auto"
+  }
+ ]
 }
